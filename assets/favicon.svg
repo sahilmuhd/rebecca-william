@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64" width="64" height="64" >
+<defs>
+  <radialGradient id="gP" cx="50%" cy="96%" r="105%" fx="50%" fy="100%">
+    <stop offset="0" stop-color="#EBD9AE"/>
+    <stop offset=".22" stop-color="#FBF3DF"/>
+    <stop offset=".55" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#F7F1E4"/>
+  </radialGradient>
+  <radialGradient id="gS" cx="50%" cy="100%" r="110%" fx="50%" fy="100%">
+    <stop offset="0" stop-color="#E7D3A4"/>
+    <stop offset=".3" stop-color="#FAF2DE"/>
+    <stop offset="1" stop-color="#FFFFFF"/>
+  </radialGradient>
+  <linearGradient id="gLip" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#E6CC93"/>
+    <stop offset=".6" stop-color="#F3E3B8"/>
+    <stop offset="1" stop-color="#FBF1D6"/>
+  </linearGradient>
+  <linearGradient id="gLeaf" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#CFC69C"/>
+    <stop offset="1" stop-color="#EDE7CF"/>
+  </linearGradient>
+  <linearGradient id="gBud" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#C9BC8A"/>
+    <stop offset="1" stop-color="#F6EFD9"/>
+  </linearGradient>
+
+  <!-- one broad petal, base at 0,0 pointing up, length 100 -->
+  <path id="pet" d="M0,0 C-52,-4 -84,-52 -40,-90 C-24,-104 24,-104 40,-90 C84,-52 52,-4 0,0Z"/>
+  <!-- narrower sepal -->
+  <path id="sep" d="M0,0 C-36,-14 -42,-72 0,-100 C42,-72 36,-14 0,0Z"/>
+
+  <g id="orchid">
+    <!-- sepals -->
+    <g fill="url(#gS)" stroke="#B8975A" stroke-width="1" stroke-linejoin="round">
+      <use href="#sep" transform="rotate(-142) scale(.98)"/>
+      <use href="#sep" transform="rotate(142) scale(.98)"/>
+      <use href="#sep" transform="scale(.9)"/>
+    </g>
+    <g stroke="#DCC79A" stroke-width=".6" fill="none" opacity=".8">
+      <path d="M0,-6 L0,-58 M-4,-8 Q-8,-34 -6,-56 M4,-8 Q8,-34 6,-56" transform="scale(.9)"/>
+      <path d="M0,-6 L0,-58 M-4,-8 Q-8,-34 -6,-56 M4,-8 Q8,-34 6,-56" transform="rotate(-142) scale(.95)"/>
+      <path d="M0,-6 L0,-58 M-4,-8 Q-8,-34 -6,-56 M4,-8 Q8,-34 6,-56" transform="rotate(142) scale(.95)"/>
+    </g>
+    <!-- broad lateral petals -->
+    <g fill="url(#gP)" stroke="#B8975A" stroke-width="1.1" stroke-linejoin="round">
+      <use href="#pet" transform="rotate(-84) scale(1.0)"/>
+      <use href="#pet" transform="rotate(84) scale(1.0)"/>
+    </g>
+    <g stroke="#DCC79A" stroke-width=".6" fill="none" opacity=".85">
+      <g transform="rotate(-84)">
+        <path d="M0,-4 Q-14,-30 -26,-72"/><path d="M0,-4 Q-6,-34 -12,-84"/><path d="M0,-4 L0,-88"/>
+        <path d="M0,-4 Q6,-34 12,-84"/><path d="M0,-4 Q14,-30 26,-72"/>
+      </g>
+      <g transform="rotate(84)">
+        <path d="M0,-4 Q-14,-30 -26,-72"/><path d="M0,-4 Q-6,-34 -12,-84"/><path d="M0,-4 L0,-88"/>
+        <path d="M0,-4 Q6,-34 12,-84"/><path d="M0,-4 Q14,-30 26,-72"/>
+      </g>
+    </g>
+    <!-- lip (labellum), pointing down -->
+    <g transform="rotate(180)">
+      <g fill="url(#gLip)" stroke="#B8975A" stroke-width=".9" stroke-linejoin="round">
+        <path d="M0,-2 C-14,-4 -30,-12 -26,-27 C-22,-36 -8,-32 0,-16Z"/>
+        <path d="M0,-2 C14,-4 30,-12 26,-27 C22,-36 8,-32 0,-16Z"/>
+        <path d="M0,-6 C-12,-14 -13,-34 -5,-47 Q0,-55 5,-47 C13,-34 12,-14 0,-6Z" fill="#E9D09A"/>
+      </g>
+      <path d="M-5,-47 Q-12,-56 -7,-62 M5,-47 Q12,-56 7,-62" stroke="#B8975A" stroke-width=".8" fill="none" stroke-linecap="round"/>
+      <g fill="#8F6F3A" opacity=".7">
+        <circle cx="-3" cy="-20" r="1.1"/><circle cx="3" cy="-24" r="1.1"/><circle cx="-2" cy="-30" r="1"/>
+        <circle cx="3" cy="-35" r="1"/><circle cx="-1" cy="-40" r=".9"/><circle cx="-16" cy="-20" r=".9"/><circle cx="16" cy="-20" r=".9"/>
+      </g>
+    </g>
+    <!-- column -->
+    <ellipse cx="0" cy="-3" rx="8" ry="10" fill="#FFFDF7" stroke="#B8975A" stroke-width=".9"/>
+    <ellipse cx="0" cy="-7" rx="3.2" ry="3.6" fill="#EBD9AE" stroke="#B8975A" stroke-width=".6"/>
+  </g>
+
+  <g id="bud">
+    <path d="M0,0 C-9,-8 -11,-24 0,-34 C11,-24 9,-8 0,0Z" fill="url(#gBud)" stroke="#B8975A" stroke-width=".9"/>
+    <path d="M0,-2 L0,-28" stroke="#DCC79A" stroke-width=".6"/>
+  </g>
+  <g id="leafH">
+    <!-- long paddle leaf, base 0,0, pointing +x, length 100 -->
+    <path d="M0,0 C20,-14 62,-17 100,-1 C62,12 20,12 0,0Z" fill="url(#gLeaf)" fill-opacity=".55" stroke="#A08C5A" stroke-width=".8" stroke-linejoin="round"/>
+    <path d="M2,-.5 C34,-3 70,-2 98,-1" stroke="#A08C5A" stroke-width=".7" fill="none" opacity=".8"/>
+    <g stroke="#A08C5A" stroke-width=".45" fill="none" opacity=".55">
+      <path d="M20,-1 Q30,-8 40,-11"/><path d="M20,0 Q30,6 40,8"/>
+      <path d="M42,-2 Q52,-9 62,-11"/><path d="M42,-1 Q52,6 62,7"/>
+      <path d="M64,-2 Q74,-7 84,-8"/><path d="M64,-1 Q74,4 84,5"/>
+    </g>
+  </g>
+  <g id="smallLeaf">
+    <path d="M0,0 C6,-6 20,-6 28,0 C20,6 6,6 0,0Z" fill="#F1EAD2" stroke="#A08C5A" stroke-width=".7"/>
+    <path d="M1,0 L27,0" stroke="#A08C5A" stroke-width=".5" opacity=".8"/>
+  </g>
+</defs>
+<rect width="64" height="64" rx="14" fill="#FBF8F2"/><use href="#orchid" transform="translate(32.0,38.0) rotate(0.0) scale(0.3,0.3)"/></svg>
