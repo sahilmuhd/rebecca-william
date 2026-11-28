@@ -293,3 +293,28 @@ a.dark-btn{text-align:center}
 .scroll-cue span{font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;color:var(--beige);line-height:1;margin:0 -.2em 2px 0}
 .hero-foot{bottom:5.4rem}
 .scroll-cue,.scroll-cue:hover{text-decoration:none}
+
+/* ---- opening cover: wax-seal artwork ---- */
+.vline{display:none}
+.opening-content{position:absolute;inset:0;padding:0}
+.opening-content::before{display:none}
+.opening-content .wi{position:absolute;left:0;right:0;top:26%}
+.open-names{position:absolute;left:0;right:0;top:calc(26% + 1.6rem);margin:0;font-size:clamp(2.3rem,9.5vw,2.7rem)}
+.seal{position:absolute;left:50%;top:49.1%;translate:-50% -50%;width:max(min(34vw,176px),19dvh);height:max(min(34vw,176px),19dvh);border:0;background:transparent;box-shadow:none;border-radius:50%;color:#f3e3c3;font-size:.95rem;text-shadow:0 1px 3px rgba(40,5,5,.8),0 0 10px rgba(40,5,5,.6);animation:waxGlow 2.6s ease-in-out infinite}
+.seal:hover,.seal:active{box-shadow:0 0 34px rgba(240,200,140,.45)}
+@keyframes waxGlow{50%{box-shadow:0 0 0 8px rgba(240,200,140,.1),0 0 38px rgba(240,200,140,.38)}}
+#opening.go .seal{animation:sealpop .9s ease forwards}
+.tap{position:absolute;left:0;right:0;top:calc(49.1% + max(min(17vw,88px),9.5dvh) + 1.8rem);margin:0}
+.mandala{background-image:url(assets/closing-bg.jpg);opacity:.5}
+.opening-content .wi{top:21%}
+.open-names{top:calc(21% + 1.5rem);font-size:clamp(2rem,8.4vw,2.4rem)}
+.open-names .script{font-size:1.6rem}
+@media(max-height:700px){.opening-content .wi{top:17%}.open-names{top:calc(17% + 1.4rem);font-size:1.9rem}.open-names .script{font-size:1.4rem}}
+
+/* cover opens along the ribbon: top half lifts up, bottom half drops down */
+.half{left:0;right:0;width:100%;top:0;bottom:0}
+.hl{clip-path:inset(0 0 50.9% 0)}
+.hr{clip-path:inset(49.1% 0 0 0)}
+.hl .hbg,.hr .hbg{left:0;width:100%}
+#opening.go .hl{transform:translateY(-52%)}
+#opening.go .hr{transform:translateY(52%)}
