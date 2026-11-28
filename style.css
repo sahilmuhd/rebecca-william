@@ -277,3 +277,7 @@ a.dark-btn{text-align:center}
 .hero-text .names{font-size:clamp(3.2rem,11svh,4.7rem)}
 .hero-text .small-caps{letter-spacing:.22em}
 .hero-foot .small-caps{letter-spacing:.26em}
+
+.inv-parents .pn{display:block;white-space:nowrap;font-size:clamp(.95rem,4.6vw,1.3rem)}
+.frame.has-img{padding:4px;width:150px;height:150px}
+.frame.has-img img{display:block}
