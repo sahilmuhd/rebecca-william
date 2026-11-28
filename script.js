@@ -111,7 +111,6 @@ function tick() {
 if (validDate) { cd.hidden = false; soon.hidden = true; tick(); setInterval(tick, 1000); }
 
 /* Map button: a real link (works in WhatsApp in-app browsers); URL stays editable above */
-$("#mapBtn").href = w.mapUrl;
 $("#receptionBtn").href = w.receptionUrl;
 
 /* Scroll reveals */

@@ -319,3 +319,9 @@ a.dark-btn{text-align:center}
 #opening.go .hl{transform:translateY(-52%)}
 #opening.go .hr{transform:translateY(52%)}
 .inv-parents.gp{margin-top:.7rem}
+
+/* site credit footer */
+.site-foot{background:#1c100b;text-align:center;padding:1.3rem 1.2rem 4.6rem;border-top:1px solid rgba(197,154,99,.35)}
+.sf-line{font-size:.78rem;letter-spacing:.04em;color:var(--beige);opacity:.85}
+.sf-line a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.church-loc{margin-top:.5rem;font-size:1.05rem;letter-spacing:.04em;opacity:.85}
