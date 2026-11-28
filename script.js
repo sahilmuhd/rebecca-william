@@ -21,7 +21,7 @@ const weddingData = {
   },
   // Paste your Google Apps Script Web App URL here (see rsvp-apps-script.gs).
   // While this is empty the RSVP section stays hidden, so guests never see a form that cannot send.
-  rsvpEndpoint: ""
+  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbxdkygpamV8BCFaquVwRXI6hgh3OPwzTTozlAzF-8423SDYa4ClQhcNfTjjty0y8LnV/exec"
 };
 /* ==================================== */
 
