@@ -281,3 +281,15 @@ a.dark-btn{text-align:center}
 .inv-parents .pn{display:block;white-space:nowrap;font-size:clamp(.95rem,4.6vw,1.3rem)}
 .frame.has-img{padding:4px;width:150px;height:150px}
 .frame.has-img img{display:block}
+
+/* hero scroll arrow */
+.scroll-cue{position:absolute;left:50%;bottom:1.1rem;transform:translateX(-50%);z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);color:var(--cream);display:grid;place-items:center;background:rgba(36,21,15,.35);backdrop-filter:blur(3px);-webkit-tap-highlight-color:transparent;opacity:0;transition:opacity 1s ease 2s;animation:cueBob 1.8s ease-in-out infinite}
+.hero.in .scroll-cue{opacity:1}
+.hero-foot{bottom:4.6rem}
+@keyframes cueBob{0%,100%{translate:0 0}50%{translate:0 6px}}
+@media(prefers-reduced-motion:reduce){.scroll-cue{animation:none}}
+
+.scroll-cue{width:62px;height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;bottom:.8rem}
+.scroll-cue span{font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;color:var(--beige);line-height:1;margin:0 -.2em 2px 0}
+.hero-foot{bottom:5.4rem}
+.scroll-cue,.scroll-cue:hover{text-decoration:none}
