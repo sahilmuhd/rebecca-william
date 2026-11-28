@@ -2,8 +2,8 @@
 const weddingData = {
   groom: "William",
   bride: "Rebecca",
-  brideParents: "Pr. Daniel Konnanilkununnathil & Mrs. Liza Daniel",
-  brideAddress: "Konnanilkununnathil House, Ebenezer Gardens, Kudappanakunnu P.O., Trivandrum – 695043",
+  brideParents: "Pr. Daniel Konnanilkunnathil & Mrs. Liza Daniel",
+  brideAddress: "Konnanilkunnathil House, Ebenezer Gardens, Kudappanakunnu P.O., Trivandrum – 695043",
   groomParents: "Mr. George Thomas & Mrs. Binu George",
   groomAddress: "Karimbumannil House, Manjadi P.O., Thiruvalla – 689105",
   wedding: {
